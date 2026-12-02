@@ -1,6 +1,11 @@
 Change history for HTML-Parser
 
 {{$NEXT}}
+    - Add strict_boolean_attributes option (off by default) that emits undef
+      for value-less attributes not listed as boolean by the HTML Living
+      Standard, instead of falling back to the attribute name. Existing
+      behaviour is preserved when the option is disabled (GH#17, GH#36)
+      (Olaf Alders)
 
 3.87      2026-11-18
     - Retain entity values across stringification callbacks (GH#72)
